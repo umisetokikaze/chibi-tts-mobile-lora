@@ -1,0 +1,37 @@
+name: iOS
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'mobile/**'
+      - 'Open-iOS.command'
+      - '.github/workflows/ios.yml'
+permissions:
+  contents: read
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare verified weights and synthetic input
+        run: bash Open-iOS.command --prepare-only
+      - name: Build unsigned device app and Share extension
+        run: bash mobile/ios/build.sh --ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ChibiVoice-unsigned
+          path: mobile/ios/ChibiVoice-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 7
+      - name: Run on iPhone Simulator
+        run: bash mobile/ios/simulator.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: iOS-simulator-results
+          path: simulator-results/
+          if-no-files-found: error
+          retention-days: 7
