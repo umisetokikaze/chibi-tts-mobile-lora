@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.egg-info/
+/data/
+/runs/
+*.safetensors
+*.pt
+*.gguf
+*.wav
+
+# Modified for the mobile edition to exclude local builds, recordings and signing files.
+/mobile/chibi-lora*
+/mobile/check-features
+/chibi-tts-small/
+*.apk
+
+/mobile/ios/Model/
+/mobile/ios/ChibiVoice.xcodeproj/xcuserdata/
+/mobile/ios/ChibiVoice.xcodeproj/project.xcworkspace/
+*.ipa
+*.m4a
+*.p12
+*.mobileprovision

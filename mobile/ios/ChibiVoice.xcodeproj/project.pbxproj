@@ -1,0 +1,571 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		419E96B8B822D450ADB21EF6 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = E31BF4652761F4AEE4882CA3 /* main.m */;};
+		77EA80FCB2AB551189C8FF84 /* Home.m in Sources */ = {isa = PBXBuildFile; fileRef = BCF5FD106766A38413BF716D /* Home.m */;};
+		3D85D2395CD35FAE27178783 /* Paired.m in Sources */ = {isa = PBXBuildFile; fileRef = CA08385921384093FAE02C42 /* Paired.m */;};
+		532B5556FEB3C640DE8502B7 /* Preview.m in Sources */ = {isa = PBXBuildFile; fileRef = 5CFBD136940165245D53B320 /* Preview.m */;};
+		6DE4CE6E390D33BFCE6211E8 /* Theme.m in Sources */ = {isa = PBXBuildFile; fileRef = 584617C4C2D01FF5CBC80295 /* Theme.m */;};
+		9B0EEFA0FD88ABA16E3FEBD3 /* Training.mm in Sources */ = {isa = PBXBuildFile; fileRef = B4B4D086FB99B08EFC4AFB21 /* Training.mm */;};
+		70D26094D7F141152A83978F /* Recording.mm in Sources */ = {isa = PBXBuildFile; fileRef = 93187EF8868CD1A04956F187 /* Recording.mm */;};
+		B69528FBA3164248E12AFBB1 /* Session.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D0E54596F7C81438669046BE /* Session.cpp */;};
+		D8A4136C02F281997C877953 /* adapter.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 4FD648B2F187BA707F8742C7 /* adapter.cpp */;};
+		491EF575A558AF5D669D491A /* features.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 40BE7C605A8427AB2261E612 /* features.cpp */;};
+		93264CB534E06F0A2FB1F0C7 /* fit.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BCCE24F4150FA093E988A49A /* fit.cpp */;};
+		F493D8E3126822C66486D386 /* forward.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CD6F90D8BCFE55FD22688D8E /* forward.cpp */;};
+		36AC79F5B764A59CE09FC780 /* train.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FFA6E524C21929A3EFB9228C /* train.cpp */;};
+		1E77DD73242E9FF621F9342A /* vocoder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 422FB9AA09FE2105DF4721F0 /* vocoder.cpp */;};
+		0A2C7001F07F97D8F871F9AB /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49020A04DE0AA46EC16B6B5A /* Accelerate.framework */;};
+		F8AF2841784AA1FFD0CD7105 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 53593C568DEC0F62F055B9EB /* AudioToolbox.framework */;};
+		01A87BDAEBF36A28BF711ED0 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 686DE129FA6CE09648D54A8F /* AVFoundation.framework */;};
+		6A539E8AC285A0827090E032 /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 618BB0644A2D3C6CD2440A1C /* CoreFoundation.framework */;};
+		A698424D45E0AAAA823C8E27 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 945A5ACA886A526AFF31FD28 /* CoreGraphics.framework */;};
+		2358AE2AD8E0B9E36F30740C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 360676DAC895F69AF5846AA0 /* Foundation.framework */;};
+		83AE35EBB6448AFA2B792FD1 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 55141EB60F87CEE656452AF5 /* QuartzCore.framework */;};
+		E85BD8478261B71B27205716 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77AD856797D0F21B1B009B0C /* UIKit.framework */;};
+		6B688FE5CE8B48480BAFD09C /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 005B4384D90AB8D03B257111 /* UniformTypeIdentifiers.framework */;};
+		87AAB22CE4BF9B5C9F3FFD45 /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = E385792694D0B0B68436607B /* libz.tbd */;};
+		D0ADC22F3C046CC76298F620 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 795A02A63DC9C1E86758E98F /* Assets.xcassets */;};
+		FD57E9B16885BEBF76EEE08F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6D123AE8AB04EEE632CC6C18 /* PrivacyInfo.xcprivacy */;};
+		917C1643CAE50958B2132871 /* config.json in Resources */ = {isa = PBXBuildFile; fileRef = 05FC75447516BC9D21C74C08 /* config.json */;};
+		EC8967ED3084C69C722DDDDE /* model.safetensors in Resources */ = {isa = PBXBuildFile; fileRef = EBC1BB0764210BB52713C0EE /* model.safetensors */;};
+		93726DC476E7541B0831D6B6 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = A2553752ED447E1147617C1B /* LICENSE */;};
+		6B08958D2C7E48DA981FEFB1 /* Incoming.m in Sources */ = {isa = PBXBuildFile; fileRef = 50ED08582D01435B86807F49 /* Incoming.m */;};
+		5163F2C36FDF4155AD5E44F1 /* ChibiShare.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 6288F03FA49E49558A86E6F2 /* ChibiShare.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); };};
+		421239BF03C341AA8CE66F63 /* Share.m in Sources */ = {isa = PBXBuildFile; fileRef = C47CA23DEA0E4573B852DBBB /* Share.m */;};
+		3A8FAFB202434F1891219048 /* Incoming.m in Sources */ = {isa = PBXBuildFile; fileRef = 50ED08582D01435B86807F49 /* Incoming.m */;};
+		61719A96E8DB4CC1A2E8A5A9 /* Home.m in Sources */ = {isa = PBXBuildFile; fileRef = BCF5FD106766A38413BF716D /* Home.m */;};
+		87EF056971A84B46829D4795 /* Preview.m in Sources */ = {isa = PBXBuildFile; fileRef = 5CFBD136940165245D53B320 /* Preview.m */;};
+		E9DEB46554474179A4718CB2 /* Theme.m in Sources */ = {isa = PBXBuildFile; fileRef = 584617C4C2D01FF5CBC80295 /* Theme.m */;};
+		3AD230E3B4004BA3BA29A6D0 /* Training.mm in Sources */ = {isa = PBXBuildFile; fileRef = B4B4D086FB99B08EFC4AFB21 /* Training.mm */;};
+		901C12E10CA2450FAEF880D1 /* Recording.mm in Sources */ = {isa = PBXBuildFile; fileRef = 93187EF8868CD1A04956F187 /* Recording.mm */;};
+		EEEBABF8462E41318B85E5E9 /* Session.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D0E54596F7C81438669046BE /* Session.cpp */;};
+		E50BF5A2EE4F4A059B81A891 /* adapter.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 4FD648B2F187BA707F8742C7 /* adapter.cpp */;};
+		2F63974D6F1C4CB7A49F5CC4 /* features.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 40BE7C605A8427AB2261E612 /* features.cpp */;};
+		73C4EFC7EB154FB0B137BB1D /* fit.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BCCE24F4150FA093E988A49A /* fit.cpp */;};
+		55C478CC0E464561B98FC2CE /* forward.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CD6F90D8BCFE55FD22688D8E /* forward.cpp */;};
+		4C830964AE6F4EF6A2214481 /* train.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FFA6E524C21929A3EFB9228C /* train.cpp */;};
+		7C802507C80A433491B977E4 /* vocoder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 422FB9AA09FE2105DF4721F0 /* vocoder.cpp */;};
+		066495BEE3A54041B6B590DD /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49020A04DE0AA46EC16B6B5A /* Accelerate.framework */;};
+		C43A3BA508994BDC8AB8993F /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 53593C568DEC0F62F055B9EB /* AudioToolbox.framework */;};
+		DF0C85F583534EC496C4C556 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 686DE129FA6CE09648D54A8F /* AVFoundation.framework */;};
+		38698CECE80C4354B8B3C404 /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 618BB0644A2D3C6CD2440A1C /* CoreFoundation.framework */;};
+		AF3B935BED0B49949D40697B /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 945A5ACA886A526AFF31FD28 /* CoreGraphics.framework */;};
+		BDBD421CB50D48EE83033BE0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 360676DAC895F69AF5846AA0 /* Foundation.framework */;};
+		B2C359A066BF4F738B45F372 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 55141EB60F87CEE656452AF5 /* QuartzCore.framework */;};
+		897920B19D544695BF086BA1 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77AD856797D0F21B1B009B0C /* UIKit.framework */;};
+		1C7E527DA0804D95B90517B0 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 005B4384D90AB8D03B257111 /* UniformTypeIdentifiers.framework */;};
+		2C14688F03AF4FCAA3F1D3B8 /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = E385792694D0B0B68436607B /* libz.tbd */;};
+		9FB9CA5AC39C40CC86A74437 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6D123AE8AB04EEE632CC6C18 /* PrivacyInfo.xcprivacy */;};
+		A12D1BB707C3465681FF4015 /* config.json in Resources */ = {isa = PBXBuildFile; fileRef = 05FC75447516BC9D21C74C08 /* config.json */;};
+		CD117C392305432D92C9D78B /* model.safetensors in Resources */ = {isa = PBXBuildFile; fileRef = EBC1BB0764210BB52713C0EE /* model.safetensors */;};
+		F5F5688FD5AF46F39BC43BA5 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = A2553752ED447E1147617C1B /* LICENSE */;};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D49A3C04E78A470CA89801C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4813494D137E1631BBA301D5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8D0FB3D0C8254156A7FA981A;
+			remoteInfo = ChibiShare;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6310E5F48AF94C62ABE6D860 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				5163F2C36FDF4155AD5E44F1 /* ChibiShare.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		E31BF4652761F4AEE4882CA3 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>";};
+		859984C551BADB7A345E70B7 /* Home.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Home.h; sourceTree = "<group>";};
+		BCF5FD106766A38413BF716D /* Home.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Home.m; sourceTree = "<group>";};
+		DCC21B6BE31014587340D55E /* Paired.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Paired.h; sourceTree = "<group>";};
+		CA08385921384093FAE02C42 /* Paired.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Paired.m; sourceTree = "<group>";};
+		1079A254C3FF1C7ECF9EF681 /* Preview.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Preview.h; sourceTree = "<group>";};
+		5CFBD136940165245D53B320 /* Preview.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Preview.m; sourceTree = "<group>";};
+		15519BE4E7D28050A9685E74 /* Theme.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Theme.h; sourceTree = "<group>";};
+		584617C4C2D01FF5CBC80295 /* Theme.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Theme.m; sourceTree = "<group>";};
+		CFE4F5844F519C27C395D05E /* Training.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Training.h; sourceTree = "<group>";};
+		B4B4D086FB99B08EFC4AFB21 /* Training.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Training.mm; sourceTree = "<group>";};
+		61E35FE6916244DA14FFD6B6 /* Recording.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Recording.h; sourceTree = "<group>";};
+		93187EF8868CD1A04956F187 /* Recording.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Recording.mm; sourceTree = "<group>";};
+		91E61638DCA8C75BB8282493 /* Session.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Session.h; sourceTree = "<group>";};
+		D0E54596F7C81438669046BE /* Session.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Session.cpp; sourceTree = "<group>";};
+		D0627FC0185B98D3D90B9FC2 /* adapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = adapter.h; path = ../adapter.h; sourceTree = "<group>";};
+		10F06D3E848359FC6E2579AC /* audio_features.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = audio_features.h; path = ../audio_features.h; sourceTree = "<group>";};
+		FEF81ADC6F0727C2542AC6F8 /* fit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = fit.h; path = ../fit.h; sourceTree = "<group>";};
+		22BE3D4C111A6501F06DE3FD /* forward.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = forward.h; path = ../forward.h; sourceTree = "<group>";};
+		EC3C0E73A40F5061EF12C752 /* prompts.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = prompts.h; path = ../prompts.h; sourceTree = "<group>";};
+		BF83D34E57A2697818BED532 /* train.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = train.h; path = ../train.h; sourceTree = "<group>";};
+		F058142CD68CB56A241BA5A4 /* vocoder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = vocoder.h; path = ../vocoder.h; sourceTree = "<group>";};
+		4FD648B2F187BA707F8742C7 /* adapter.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = adapter.cpp; path = ../adapter.cpp; sourceTree = "<group>";};
+		40BE7C605A8427AB2261E612 /* features.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = features.cpp; path = ../features.cpp; sourceTree = "<group>";};
+		BCCE24F4150FA093E988A49A /* fit.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = fit.cpp; path = ../fit.cpp; sourceTree = "<group>";};
+		CD6F90D8BCFE55FD22688D8E /* forward.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = forward.cpp; path = ../forward.cpp; sourceTree = "<group>";};
+		FFA6E524C21929A3EFB9228C /* train.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = train.cpp; path = ../train.cpp; sourceTree = "<group>";};
+		422FB9AA09FE2105DF4721F0 /* vocoder.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = vocoder.cpp; path = ../vocoder.cpp; sourceTree = "<group>";};
+		795A02A63DC9C1E86758E98F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>";};
+		6D123AE8AB04EEE632CC6C18 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>";};
+		05FC75447516BC9D21C74C08 /* config.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = config.json; path = Model/config.json; sourceTree = "<group>";};
+		EBC1BB0764210BB52713C0EE /* model.safetensors */ = {isa = PBXFileReference; lastKnownFileType = file; name = model.safetensors; path = Model/model.safetensors; sourceTree = "<group>";};
+		A2553752ED447E1147617C1B /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE; path = ../../LICENSE; sourceTree = "<group>";};
+		49020A04DE0AA46EC16B6B5A /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT;};
+		53593C568DEC0F62F055B9EB /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT;};
+		686DE129FA6CE09648D54A8F /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT;};
+		618BB0644A2D3C6CD2440A1C /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT;};
+		945A5ACA886A526AFF31FD28 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT;};
+		360676DAC895F69AF5846AA0 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT;};
+		55141EB60F87CEE656452AF5 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT;};
+		77AD856797D0F21B1B009B0C /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT;};
+		005B4384D90AB8D03B257111 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT;};
+		E385792694D0B0B68436607B /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.text-based-dylib-definition; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT;};
+		A8792157CB4F27FB949C035F /* ChibiVoice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChibiVoice.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		9AC3B5AD93CBC0305C62F78F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>";};
+		8A25DC21A27043D081935F30 /* Incoming.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Incoming.h; sourceTree = "<group>";};
+		50ED08582D01435B86807F49 /* Incoming.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Incoming.m; sourceTree = "<group>";};
+		C47CA23DEA0E4573B852DBBB /* Share.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Share.m; sourceTree = "<group>";};
+		75D043DF03D747E09565E4DA /* Share-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Share-Info.plist; sourceTree = "<group>";};
+		6288F03FA49E49558A86E6F2 /* ChibiShare.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ChibiShare.appex; sourceTree = BUILT_PRODUCTS_DIR;};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CAFD6B725820BD8EFB592E21 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A2C7001F07F97D8F871F9AB /* Accelerate.framework in Frameworks */,
+				F8AF2841784AA1FFD0CD7105 /* AudioToolbox.framework in Frameworks */,
+				01A87BDAEBF36A28BF711ED0 /* AVFoundation.framework in Frameworks */,
+				6A539E8AC285A0827090E032 /* CoreFoundation.framework in Frameworks */,
+				A698424D45E0AAAA823C8E27 /* CoreGraphics.framework in Frameworks */,
+				2358AE2AD8E0B9E36F30740C /* Foundation.framework in Frameworks */,
+				83AE35EBB6448AFA2B792FD1 /* QuartzCore.framework in Frameworks */,
+				E85BD8478261B71B27205716 /* UIKit.framework in Frameworks */,
+				6B688FE5CE8B48480BAFD09C /* UniformTypeIdentifiers.framework in Frameworks */,
+				87AAB22CE4BF9B5C9F3FFD45 /* libz.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB5F29CCC14F4EADBC4EDF0C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				066495BEE3A54041B6B590DD /* Accelerate.framework in Frameworks */,
+				C43A3BA508994BDC8AB8993F /* AudioToolbox.framework in Frameworks */,
+				DF0C85F583534EC496C4C556 /* AVFoundation.framework in Frameworks */,
+				38698CECE80C4354B8B3C404 /* CoreFoundation.framework in Frameworks */,
+				AF3B935BED0B49949D40697B /* CoreGraphics.framework in Frameworks */,
+				BDBD421CB50D48EE83033BE0 /* Foundation.framework in Frameworks */,
+				B2C359A066BF4F738B45F372 /* QuartzCore.framework in Frameworks */,
+				897920B19D544695BF086BA1 /* UIKit.framework in Frameworks */,
+				1C7E527DA0804D95B90517B0 /* UniformTypeIdentifiers.framework in Frameworks */,
+				2C14688F03AF4FCAA3F1D3B8 /* libz.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AE7805B56D1DCAFAA071416F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A8792157CB4F27FB949C035F /* ChibiVoice.app */,
+				6288F03FA49E49558A86E6F2 /* ChibiShare.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5BA6CA76DD1BD29BBBB5547D /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				E31BF4652761F4AEE4882CA3 /* main.m */,
+				8A25DC21A27043D081935F30 /* Incoming.h */,
+				50ED08582D01435B86807F49 /* Incoming.m */,
+				859984C551BADB7A345E70B7 /* Home.h */,
+				BCF5FD106766A38413BF716D /* Home.m */,
+				DCC21B6BE31014587340D55E /* Paired.h */,
+				CA08385921384093FAE02C42 /* Paired.m */,
+				1079A254C3FF1C7ECF9EF681 /* Preview.h */,
+				5CFBD136940165245D53B320 /* Preview.m */,
+				15519BE4E7D28050A9685E74 /* Theme.h */,
+				584617C4C2D01FF5CBC80295 /* Theme.m */,
+				CFE4F5844F519C27C395D05E /* Training.h */,
+				B4B4D086FB99B08EFC4AFB21 /* Training.mm */,
+				61E35FE6916244DA14FFD6B6 /* Recording.h */,
+				93187EF8868CD1A04956F187 /* Recording.mm */,
+				91E61638DCA8C75BB8282493 /* Session.h */,
+				D0E54596F7C81438669046BE /* Session.cpp */,
+				9AC3B5AD93CBC0305C62F78F /* Info.plist */,
+				C47CA23DEA0E4573B852DBBB /* Share.m */,
+				75D043DF03D747E09565E4DA /* Share-Info.plist */,
+			);
+			name = Application;
+			sourceTree = "<group>";
+		};
+		2BA340BF271E1A0E2D6B10FC /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D0627FC0185B98D3D90B9FC2 /* adapter.h */,
+				10F06D3E848359FC6E2579AC /* audio_features.h */,
+				FEF81ADC6F0727C2542AC6F8 /* fit.h */,
+				22BE3D4C111A6501F06DE3FD /* forward.h */,
+				EC3C0E73A40F5061EF12C752 /* prompts.h */,
+				BF83D34E57A2697818BED532 /* train.h */,
+				F058142CD68CB56A241BA5A4 /* vocoder.h */,
+				4FD648B2F187BA707F8742C7 /* adapter.cpp */,
+				40BE7C605A8427AB2261E612 /* features.cpp */,
+				BCCE24F4150FA093E988A49A /* fit.cpp */,
+				CD6F90D8BCFE55FD22688D8E /* forward.cpp */,
+				FFA6E524C21929A3EFB9228C /* train.cpp */,
+				422FB9AA09FE2105DF4721F0 /* vocoder.cpp */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		369366657F0CC118760331FE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				795A02A63DC9C1E86758E98F /* Assets.xcassets */,
+				6D123AE8AB04EEE632CC6C18 /* PrivacyInfo.xcprivacy */,
+				05FC75447516BC9D21C74C08 /* config.json */,
+				EBC1BB0764210BB52713C0EE /* model.safetensors */,
+				A2553752ED447E1147617C1B /* LICENSE */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		3C3E84839B99B59B50C6F000 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				49020A04DE0AA46EC16B6B5A /* Accelerate.framework */,
+				53593C568DEC0F62F055B9EB /* AudioToolbox.framework */,
+				686DE129FA6CE09648D54A8F /* AVFoundation.framework */,
+				618BB0644A2D3C6CD2440A1C /* CoreFoundation.framework */,
+				945A5ACA886A526AFF31FD28 /* CoreGraphics.framework */,
+				360676DAC895F69AF5846AA0 /* Foundation.framework */,
+				55141EB60F87CEE656452AF5 /* QuartzCore.framework */,
+				77AD856797D0F21B1B009B0C /* UIKit.framework */,
+				005B4384D90AB8D03B257111 /* UniformTypeIdentifiers.framework */,
+				E385792694D0B0B68436607B /* libz.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		456466C57D06F35C109E9D1C /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				5BA6CA76DD1BD29BBBB5547D /* Application */,
+				2BA340BF271E1A0E2D6B10FC /* Core */,
+				369366657F0CC118760331FE /* Resources */,
+				3C3E84839B99B59B50C6F000 /* Frameworks */,
+				AE7805B56D1DCAFAA071416F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A172CEDCAE47474B615C54D5 /* ChibiVoice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B66C0B9B0D07A96A1664EE99 /* Build configuration list for PBXNativeTarget "ChibiVoice" */;
+			buildPhases = (
+				CAF85B0888D78F1F83771A07 /* Sources */,
+				CAFD6B725820BD8EFB592E21 /* Frameworks */,
+				E89B30AA1DC30A6AD8C34610 /* Resources */,
+				6310E5F48AF94C62ABE6D860 /* Embed App Extensions */,
+			);
+			buildRules = ();
+			dependencies = (
+				63AF47465447499B91524F07 /* PBXTargetDependency */,
+			);
+			name = ChibiVoice;
+			productName = ChibiVoice;
+			productReference = A8792157CB4F27FB949C035F /* ChibiVoice.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8D0FB3D0C8254156A7FA981A /* ChibiShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D45397885B24DE5B42B90A1 /* Build configuration list for PBXNativeTarget "ChibiShare" */;
+			buildPhases = (
+				1084FE50F4504BB3B47BDAB0 /* Sources */,
+				DB5F29CCC14F4EADBC4EDF0C /* Frameworks */,
+				5C3814DE6FC544029938D803 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = ChibiShare;
+			productName = ChibiShare;
+			productReference = 6288F03FA49E49558A86E6F2 /* ChibiShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4813494D137E1631BBA301D5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = A62C37BC55BCBF5089D3AD06 /* Build configuration list for PBXProject "ChibiVoice" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ja,
+				en,
+				Base,
+			);
+			mainGroup = 456466C57D06F35C109E9D1C /* Main */;
+			productRefGroup = AE7805B56D1DCAFAA071416F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A172CEDCAE47474B615C54D5 /* ChibiVoice */,
+				8D0FB3D0C8254156A7FA981A /* ChibiShare */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E89B30AA1DC30A6AD8C34610 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0ADC22F3C046CC76298F620 /* Assets.xcassets in Resources */,
+				FD57E9B16885BEBF76EEE08F /* PrivacyInfo.xcprivacy in Resources */,
+				917C1643CAE50958B2132871 /* config.json in Resources */,
+				EC8967ED3084C69C722DDDDE /* model.safetensors in Resources */,
+				93726DC476E7541B0831D6B6 /* LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5C3814DE6FC544029938D803 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9FB9CA5AC39C40CC86A74437 /* PrivacyInfo.xcprivacy in Resources */,
+				A12D1BB707C3465681FF4015 /* config.json in Resources */,
+				CD117C392305432D92C9D78B /* model.safetensors in Resources */,
+				F5F5688FD5AF46F39BC43BA5 /* LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CAF85B0888D78F1F83771A07 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				419E96B8B822D450ADB21EF6 /* main.m in Sources */,
+				6B08958D2C7E48DA981FEFB1 /* Incoming.m in Sources */,
+				77EA80FCB2AB551189C8FF84 /* Home.m in Sources */,
+				3D85D2395CD35FAE27178783 /* Paired.m in Sources */,
+				532B5556FEB3C640DE8502B7 /* Preview.m in Sources */,
+				6DE4CE6E390D33BFCE6211E8 /* Theme.m in Sources */,
+				9B0EEFA0FD88ABA16E3FEBD3 /* Training.mm in Sources */,
+				70D26094D7F141152A83978F /* Recording.mm in Sources */,
+				B69528FBA3164248E12AFBB1 /* Session.cpp in Sources */,
+				D8A4136C02F281997C877953 /* adapter.cpp in Sources */,
+				491EF575A558AF5D669D491A /* features.cpp in Sources */,
+				93264CB534E06F0A2FB1F0C7 /* fit.cpp in Sources */,
+				F493D8E3126822C66486D386 /* forward.cpp in Sources */,
+				36AC79F5B764A59CE09FC780 /* train.cpp in Sources */,
+				1E77DD73242E9FF621F9342A /* vocoder.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1084FE50F4504BB3B47BDAB0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				421239BF03C341AA8CE66F63 /* Share.m in Sources */,
+				3A8FAFB202434F1891219048 /* Incoming.m in Sources */,
+				61719A96E8DB4CC1A2E8A5A9 /* Home.m in Sources */,
+				87EF056971A84B46829D4795 /* Preview.m in Sources */,
+				E9DEB46554474179A4718CB2 /* Theme.m in Sources */,
+				3AD230E3B4004BA3BA29A6D0 /* Training.mm in Sources */,
+				901C12E10CA2450FAEF880D1 /* Recording.mm in Sources */,
+				EEEBABF8462E41318B85E5E9 /* Session.cpp in Sources */,
+				E50BF5A2EE4F4A059B81A891 /* adapter.cpp in Sources */,
+				2F63974D6F1C4CB7A49F5CC4 /* features.cpp in Sources */,
+				73C4EFC7EB154FB0B137BB1D /* fit.cpp in Sources */,
+				55C478CC0E464561B98FC2CE /* forward.cpp in Sources */,
+				4C830964AE6F4EF6A2214481 /* train.cpp in Sources */,
+				7C802507C80A433491B977E4 /* vocoder.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		63AF47465447499B91524F07 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8D0FB3D0C8254156A7FA981A /* ChibiShare */;
+			targetProxy = D49A3C04E78A470CA89801C6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9E953A48EEB2A3E86089012B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CHIBI_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4636E4C6B4F0E1627D4D5F9B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CHIBI_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ADEDD8AEC9CA6DC52FADCD86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CHIBI_BUNDLE_ID = local.chibi.ChibiVoice;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("$(inherited)", "CHIBI_USE_BLAS=1", "DEBUG=1");
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.1;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		9C044C232E413CFD2140456F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CHIBI_BUNDLE_ID = local.chibi.ChibiVoice;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("$(inherited)", "CHIBI_USE_BLAS=1", "NDEBUG=1");
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.1;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1BAE88ADB1784A579CB7BA65 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GCC_PREPROCESSOR_DEFINITIONS = ("$(inherited)", "CH_SHARE_EXTENSION=1");
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Share-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CHIBI_BUNDLE_ID).ChibiShare";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A033BBBDE1DE45B3B9454C33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GCC_PREPROCESSOR_DEFINITIONS = ("$(inherited)", "CH_SHARE_EXTENSION=1");
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Share-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CHIBI_BUNDLE_ID).ChibiShare";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B66C0B9B0D07A96A1664EE99 /* Build configuration list for PBXNativeTarget "ChibiVoice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9E953A48EEB2A3E86089012B /* Debug */,
+				4636E4C6B4F0E1627D4D5F9B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A62C37BC55BCBF5089D3AD06 /* Build configuration list for PBXProject "ChibiVoice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADEDD8AEC9CA6DC52FADCD86 /* Debug */,
+				9C044C232E413CFD2140456F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4D45397885B24DE5B42B90A1 /* Build configuration list for PBXNativeTarget "ChibiShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BAE88ADB1784A579CB7BA65 /* Debug */,
+				A033BBBDE1DE45B3B9454C33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4813494D137E1631BBA301D5 /* Project object */;
+}

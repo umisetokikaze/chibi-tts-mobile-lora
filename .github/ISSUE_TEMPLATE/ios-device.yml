@@ -1,0 +1,67 @@
+name: iPhone・iPad の実機テスト
+description: 共有からの学習、試聴、保存の結果を報告する
+title: "[iOS] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        成功した場合も、途中で止まった場合も報告できます。タイトルには機種と結果を書いてください。
+        **この報告は公開されます。** 録音、学習結果、Apple ID、端末の識別子、署名情報は添付しないでください。
+        エラーを引用する場合はファイル名と個人情報を伏せてください。
+  - type: input
+    id: device
+    attributes:
+      label: 機種と OS バージョン
+      placeholder: iPhone 15 / iOS 18.5
+    validations:
+      required: true
+  - type: dropdown
+    id: installation
+    attributes:
+      label: インストール方法
+      options:
+        - モデル同梱の Xcode 版
+        - Git からビルド
+        - 再署名した IPA
+        - その他
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: アプリの版・Xcode の版
+      placeholder: 例）1.1（ビルド 2）、Xcode 16.4
+  - type: dropdown
+    id: source
+    attributes:
+      label: 録音の渡し方
+      options:
+        - ボイスメモの共有
+        - ファイルの共有（同梱サンプル）
+        - ファイルの共有（別の録音）
+        - ほかのアプリから共有
+        - アプリ本体で開く
+        - インストールや起動の段階で止まった
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: 結果
+      options:
+        - 学習・試聴・保存まで成功
+        - ビルド・インストール・起動で止まった
+        - 共有先に表示されない
+        - 録音を読み込めない
+        - 学習中に止まった、または画面が閉じた
+        - 試聴に問題がある
+        - LoRA または統合モデルを保存できない
+        - その他・一部のみ試した
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 補足
+      description: 分かる範囲で、音声の形式と秒数、選んだベース、学習時間、最後にできた操作やエラーを書いてください。
+      placeholder: 同梱の M4A、yamato、学習と試聴準備にかかった秒数、保存できたファイルの種類など
