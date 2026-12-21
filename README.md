@@ -5,8 +5,8 @@
 **インストール後は iPhone・iPad 単体で動きます。** 録音の変換、話者 LoRA の学習、固定例文の音声生成、モデルの統合はすべて端末内で行います。Mac への接続や推論サーバーは不要です。
 学習前後の同じ例文を聴き比べ、LoRA または統合モデルを保存できます。録音を事前に「ファイル」に保存する手順は不要です。
 
-[実機テスト版をダウンロード（ZIP）](https://github.com/umisetokikaze/chibi-tts-mobile-lora/archive/refs/tags/ios-v1.1.0-beta.2.zip) ·
-[リリースと検証範囲](https://github.com/umisetokikaze/chibi-tts-mobile-lora/releases/tag/ios-v1.1.0-beta.2) ·
+[実機テスト版をダウンロード（ZIP）](https://github.com/umisetokikaze/chibi-tts-mobile-lora/archive/refs/tags/ios-v1.1.0-beta.3.zip) ·
+[リリースと検証範囲](https://github.com/umisetokikaze/chibi-tts-mobile-lora/releases/tag/ios-v1.1.0-beta.3) ·
 [結果を報告する](https://github.com/umisetokikaze/chibi-tts-mobile-lora/issues/new?template=ios-device.yml)
 
 [simulacra-inc/chibi-tts](https://github.com/simulacra-inc/chibi-tts/tree/862e58717ac5bc9373e6dd9b2f7b6172d6d095bf) を基に、
@@ -24,11 +24,11 @@
 
 ## 手元の Mac から iPhone・iPad で試す
 
-必要なものは Mac、Xcode、iOS / iPadOS 15 以降の実機です。**公開時点で実機動作は未確認です。**
-本体と共有拡張の arm64 ビルド、Linux の ARM64 エミュレーターでの学習と書き出しを確認しました。
+必要なものは Mac、Xcode、iOS / iPadOS 15 以降の実機です。**iPhone の実機動作は未確認です。**
+[GitHub Actions の iPhone シミュレーター](https://github.com/umisetokikaze/chibi-tts-mobile-lora/actions/runs/50813533852) で、音声の取り込み、学習、試聴用 WAV と統合 ZIP の生成を確認しました。
 
 1. Mac で ZIP を展開し、[Open-iOS.command](Open-iOS.command) を実行します。ターミナルを使う場合は、展開したフォルダで `bash Open-iOS.command` を実行します。
-   初回は Hugging Face から公開モデルを約18 MB 取得して検証し、テスト用の合成音声を作成します。Python は不要です。
+   モデル同梱版では取得不要です。ソース版の初回は Hugging Face から公開モデルを約18 MB 取得して検証し、テスト用の合成音声を作成します。Python は不要です。
 2. Xcode が開いたら、PROJECT の Build Settings にある `CHIBI_BUNDLE_ID` を自分用の識別子に変更します。
    TARGETS の ChibiVoice と ChibiShare に同じ Team を指定し、ChibiVoice を実機で Run します。
 3. 「ボイスメモ」の録音を1件（1〜60秒、推奨10〜30秒）共有し、「ちび音声ラボ」を選びます。共有先に見当たらないときは、アプリの列の「その他」を確認してください。

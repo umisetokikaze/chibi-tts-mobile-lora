@@ -3,25 +3,25 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    tags: ['ios-v*']
     paths:
       - 'mobile/**'
       - 'Open-iOS.command'
-      - '.github/workflows/ios.yml'
 permissions:
   contents: read
 jobs:
   ios:
-    runs-on: macos-26
+    runs-on: macos-15
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Prepare verified weights and synthetic input
         run: bash Open-iOS.command --prepare-only
       - name: Build unsigned device app and Share extension
         run: bash mobile/ios/build.sh --ipa
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ChibiVoice-unsigned
           path: mobile/ios/ChibiVoice-unsigned.ipa
@@ -29,9 +29,48 @@ jobs:
           retention-days: 7
       - name: Run on iPhone Simulator
         run: bash mobile/ios/simulator.sh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: iOS-simulator-results
           path: simulator-results/
           if-no-files-found: error
           retention-days: 7
+      - name: Package the offline Xcode project
+        if: startsWith(github.ref, 'refs/tags/ios-v')
+        run: |
+          git archive --format=zip -o ChibiVoice-Xcode.zip HEAD
+          zip -q ChibiVoice-Xcode.zip mobile/ios/Model/{config.json,model.safetensors} Samples/*.wav Samples/mio-free.m4a
+          unzip -tq ChibiVoice-Xcode.zip
+      - uses: actions/upload-artifact@v7
+        if: startsWith(github.ref, 'refs/tags/ios-v')
+        with:
+          name: offline
+          path: ChibiVoice-Xcode.zip
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    needs: ios
+    if: startsWith(github.ref, 'refs/tags/ios-v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+      - name: Publish tested packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          zip -q -j previews.zip iOS-simulator-results/{before.wav,after.wav,result.json}
+          files=(ChibiVoice-unsigned/ChibiVoice-unsigned.ipa offline/ChibiVoice-Xcode.zip previews.zip)
+          sha256sum "${files[@]}" | sed 's|  .*/|  |' > SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease \
+            --title "ちび音声ラボ iOS · $GITHUB_REF_NAME" \
+            --notes 'iPhone シミュレーターで学習・試聴音声の生成・書き出しを確認したテスト版です。実機の共有メニューと性能は未確認です。
+
+          - ChibiVoice-Xcode.zip はモデルとサンプルを同梱しています。Mac で展開して Open-iOS.command を実行してください。
+          - ChibiVoice-unsigned.ipa は本体と共有拡張の両方に署名が必要です。
+          - previews.zip はテストで生成した学習前後の音声と計測結果です。
+
+          [使い方](https://github.com/umisetokikaze/chibi-tts-mobile-lora#readme) · [実機テスト報告](https://github.com/umisetokikaze/chibi-tts-mobile-lora/issues/new?template=ios-device.yml)' \
+            "${files[@]}" SHA256SUMS.txt
