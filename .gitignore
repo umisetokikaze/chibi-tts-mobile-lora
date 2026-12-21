@@ -21,3 +21,5 @@ __pycache__/
 *.m4a
 *.p12
 *.mobileprovision
+/mobile/ios/.prepare.*/
+/Samples/

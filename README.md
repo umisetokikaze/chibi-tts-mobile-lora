@@ -2,13 +2,12 @@
 
 **ボイスメモ → 共有 → ちび音声ラボ → この録音で学習**
 
-iPhone・iPad で、録音を「ファイル」に保存する手順を挟まずに話者 LoRA を作れます。
-学習前後の同じ例文を聴き比べ、差分の LoRA または統合モデルを保存できます。
+iPhone・iPad の共有画面で、1件の録音から話者 LoRA を作るアプリです。
+学習前後の同じ例文を聴き比べ、LoRA または統合モデルを保存できます。録音を事前に「ファイル」に保存する手順は不要です。
 
-[モデル同梱の Xcode 版](https://github.com/umisetokikaze/chibi-tts-mobile-lora/releases/download/ios-v1.1.0-beta.1/chibi-lora-ios-share-xcode.zip) ·
-[合成音声で試す（M4A）](https://github.com/umisetokikaze/chibi-tts-mobile-lora/releases/download/ios-v1.1.0-beta.1/chibi-share-mio.m4a) ·
-[配布物と検証記録](https://github.com/umisetokikaze/chibi-tts-mobile-lora/releases/tag/ios-v1.1.0-beta.1) ·
-[実機での結果を報告](https://github.com/umisetokikaze/chibi-tts-mobile-lora/issues/new?template=ios-device.yml)
+[実機テスト版をダウンロード（ZIP）](https://github.com/umisetokikaze/chibi-tts-mobile-lora/archive/refs/tags/ios-v1.1.0-beta.2.zip) ·
+[リリースと検証範囲](https://github.com/umisetokikaze/chibi-tts-mobile-lora/releases/tag/ios-v1.1.0-beta.2) ·
+[結果を報告する](https://github.com/umisetokikaze/chibi-tts-mobile-lora/issues/new?template=ios-device.yml)
 
 [simulacra-inc/chibi-tts](https://github.com/simulacra-inc/chibi-tts/tree/862e58717ac5bc9373e6dd9b2f7b6172d6d095bf) を基に、
 モバイル用の学習器とアプリを追加し、この README を改訂した非公式の実験版です。
@@ -16,29 +15,37 @@ iPhone・iPad で、録音を「ファイル」に保存する手順を挟まず
 
 ## iPhone・iPad で試す
 
-対象は iOS / iPadOS 15 以降です。**iPhone・iPad の実機ではまだ確認していません。**
-本体・共有拡張の arm64 ビルドと、Linux の ARM64 エミュレーターでの学習・書き出しを確認しました。
+必要なものは Mac、Xcode、iOS / iPadOS 15 以降の実機です。**公開時点で実機動作は未確認です。**
+本体と共有拡張の arm64 ビルド、Linux の ARM64 エミュレーターでの学習と書き出しを確認しました。
 
-1. Mac でモデル同梱 ZIP を展開し、`chibi-tts/mobile/ios/ChibiVoice.xcodeproj` を Xcode で開きます。
-2. PROJECT の Build Settings で `CHIBI_BUNDLE_ID` を自分用の識別子に変更します。
+1. Mac で ZIP を展開し、[Open-iOS.command](Open-iOS.command) を実行します。ターミナルを使う場合は、展開したフォルダで `bash Open-iOS.command` を実行します。
+   初回は Hugging Face から公開モデルを約18 MB 取得して検証し、テスト用の合成音声を作成します。Python は不要です。
+2. Xcode が開いたら、PROJECT の Build Settings にある `CHIBI_BUNDLE_ID` を自分用の識別子に変更します。
    TARGETS の ChibiVoice と ChibiShare に同じ Team を指定し、ChibiVoice を実機で Run します。
-3. 「ファイル」から付属の `Samples/mio-free.m4a` を共有します。「ちび音声ラボ」が見当たらない場合はアプリの列の「その他」を確認してください。
-   ベースを **yamato** にして「この録音で学習」を押すと、合成音声 mio に合わせた変化を聴き比べられます。
-4. 「学習前」「学習後」を再生し、「LoRA を保存」「統合モデルを保存」を試してください。
-   **共有画面を閉じると未保存の結果は消えます。** アプリ本体にある前回の結果は残ります。
+3. 「ボイスメモ」の録音を1件（1〜60秒、推奨10〜30秒）共有し、「ちび音声ラボ」を選びます。共有先に見当たらないときは、アプリの列の「その他」を確認してください。
+4. 「この録音で学習」を押して画面を開いたまま待ち、「学習前」「学習後」を再生します。
+   **共有画面を閉じる前に**「LoRA を保存」「統合モデルを保存」を試してください。本体の前回の結果は残ります。
 
-「ボイスメモ」からも、使用許可のある一人分の録音を1件（1〜60秒、推奨10〜30秒）共有できます。
-学習は端末内で行います。保存先にクラウドを選ぶと、そのサービスにファイルが渡ります。
+**自分の声を使わずに試すには**、Mac で生成された `Samples/mio-free.m4a` を実機に転送し、「ファイル」から共有します。
+ベースを **yamato** にすると、合成音声 mio に合わせた変化を聴き比べられます。
 
-結果は [実機テスト用のフォーム](https://github.com/umisetokikaze/chibi-tts-mobile-lora/issues/new?template=ios-device.yml) から報告できます。
-成功した場合も、機種と OS、どこまで進めたかが参考になります。**公開 Issue に録音・学習結果・個人情報は添付しないでください。**
+[実機テスト用のフォーム](https://github.com/umisetokikaze/chibi-tts-mobile-lora/issues/new?template=ios-device.yml) から、成功・失敗のどちらも報告できます。
+機種、OS、どこまで進めたかが参考になります。**公開 Issue に録音・学習結果・個人情報は添付しないでください。**
 
-## ソースからのビルド
+学習は端末内で行います。使用許可のある一人分の音声を選んでください。保存先にクラウドを選ぶと、そのサービスにファイルが渡ります。
 
-Git から取得した場合は、リポジトリ直下で `mobile/fetch.sh mobile/ios/Model` を実行してから上の手順に進みます。
-Mac の `mobile/ios/check.sh` で共有入力・音声変換と両ターゲットの署名なしビルドを確認できます。
-`uv run python mobile/ios/tests/test_session.py mobile/ios/Model` で CLI との一致を確認できます。
+## ビルドと確認
 
+リポジトリ直下で実行します。未署名 IPA はそのままインストールできません。本体と共有拡張の両方に署名が必要です。
+
+| 目的 | コマンド |
+| --- | --- |
+| モデルとテスト用音声を準備する | `bash Open-iOS.command --prepare-only` |
+| Mac で未署名 IPA を作る | `bash Open-iOS.command --ipa` |
+| モデル準備後、Mac で共有入力・録音変換と本体・拡張のビルドを検査する | `bash mobile/ios/check.sh` |
+| モデル準備後、CLI と出力を比較する | `uv run python mobile/ios/tests/test_session.py mobile/ios/Model` |
+
+プロジェクトは `mobile/ios/ChibiVoice.xcodeproj`、未署名 IPA の出力先は `mobile/ios/ChibiVoice-unsigned.ipa` です。
 本体では「録音を選んで学習」または「例文で学習」を使えます。例文モードでは1文目から順に1〜4件の録音を選びます。
 アプリ本体の直近の結果は、本体で次の学習に成功したときに置き換わります。
 

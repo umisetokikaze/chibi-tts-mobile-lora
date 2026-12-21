@@ -13,19 +13,4 @@ xcrun --sdk macosx clang++ -std=c++17 -fobjc-arc -fblocks -O3 -Wall -Wextra \
     -framework Foundation -framework CoreFoundation -framework AudioToolbox -framework UniformTypeIdentifiers \
     "$work/Incoming.o" Recording.mm tests/IncomingTests.mm -o "$work/check-incoming"
 "$work/check-incoming"
-xcodebuild -project ChibiVoice.xcodeproj -scheme ChibiVoice -configuration Release \
-    -destination 'generic/platform=iOS' -derivedDataPath "$work" CODE_SIGNING_ALLOWED=NO build
-app="$work/Build/Products/Release-iphoneos/ChibiVoice.app"
-share="$app/PlugIns/ChibiShare.appex"
-read_key() { /usr/libexec/PlistBuddy -c "Print :$2" "$1/Info.plist"; }
-for bundle in "$app" "$share"; do
-    plutil -lint "$bundle/Info.plist" "$bundle/PrivacyInfo.xcprivacy"
-    for item in config.json model.safetensors; do cmp "Model/$item" "$bundle/$item"; done
-    cmp ../../LICENSE "$bundle/LICENSE"
-    xcrun lipo "$bundle/$(read_key "$bundle" CFBundleExecutable)" -verify_arch arm64
-done
-test "$(read_key "$share" CFBundleIdentifier)" = "$(read_key "$app" CFBundleIdentifier).ChibiShare"
-test "$(read_key "$share" NSExtension:NSExtensionPointIdentifier)" = com.apple.share-services
-for key in CFBundleVersion CFBundleShortVersionString; do
-    test "$(read_key "$share" "$key")" = "$(read_key "$app" "$key")"
-done
+bash build.sh --check
